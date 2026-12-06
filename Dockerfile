@@ -5,6 +5,7 @@ WORKDIR /app
 COPY pyproject.toml ./
 COPY src/ ./src/
 COPY configs/ ./configs/
+COPY example_house.json ./example_house.json
 
 RUN pip install --no-cache-dir .
 
