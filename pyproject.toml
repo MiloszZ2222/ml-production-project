@@ -22,6 +22,8 @@ dependencies = [
     "cloudpickle",
     "fastapi",
     "uvicorn[standard]",
+    "streamlit",
+    "requests"
 ]
 
 [project.optional-dependencies]
