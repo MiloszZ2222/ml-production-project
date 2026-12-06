@@ -23,4 +23,3 @@ mlflow-storage/
 *.joblib
 *.zip
 
-example_house.json
