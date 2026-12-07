@@ -108,3 +108,17 @@ def test_predict_unknown_feature(
     response = client.post("/predict", json=house_data)
 
     assert response.status_code == 422
+
+
+def test_predict_model_unavailable(client: TestClient, house_data: dict):
+    """Return HTTP 503 when the ML model is unavailable."""
+
+    app.dependency_overrides.pop(get_model, None)
+
+    try:
+        response = client.post("/predict", json=house_data)
+
+        assert response.status_code == 503
+        assert response.json() == {"detail": "Model is not loaded."}
+    finally:
+        app.dependency_overrides.clear()
