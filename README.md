@@ -13,8 +13,7 @@ An end-to-end machine learning project for predicting residential property sale 
 **Streamlit UI** — http://localhost:8501  
 **FastAPI interactive documentation** — http://localhost:8000/docs
 
-<!-- TODO: Add a screenshot after capturing the running Streamlit app. -->
-<!-- Example: ![Streamlit prediction demo](docs/images/streamlit-demo.png) -->
+![House Price Prediction - Streamlit Interface](docs/images/streamlit-demo.png)
 
 The UI starts from a complete example property and lets users modify selected features. Streamlit sends the full **79-feature** request to the existing `POST /predict` endpoint; the model is served only by FastAPI.
 
